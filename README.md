@@ -55,9 +55,7 @@ cd frontend && npm install && npm start
 ```
 
 Run the two commands in separate terminal windows, then open http://localhost:3000 in your browser.
-If your database uses a different login than the PostgreSQL default, the developer guide shows where to set it.
-
-Developers can find setup options, the game protocol and known issues in the [developer guide](docs/DEVELOPMENT.md).
+If your database uses a different login than the PostgreSQL default, copy `backend/env.sample` to `backend/.env` and set it there.
 
 ## License
 

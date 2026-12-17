@@ -1,6 +1,6 @@
 # Roulette Simulator: web client
 
-React 18 (Create React App) client for the Roulette Simulator game server. See `docs/DEVELOPMENT.md` for setup.
+React 18 (Create React App) client for the Roulette Simulator game server. See the root `README.md` for setup.
 
 ```bash
 npm install
