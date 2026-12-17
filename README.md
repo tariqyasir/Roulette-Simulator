@@ -1,6 +1,6 @@
 # Roulette Simulator
 
-Classic European roulette you can play in your browser, just for fun.
+The home of **Roulette Royale**, classic European roulette you can play in your browser, just for fun.
 
 Pick a table, place your chips, and watch the wheel decide.
 Every game uses **play money only**. There are no deposits, no withdrawals and nothing to buy, so you can enjoy the game with nothing at stake.

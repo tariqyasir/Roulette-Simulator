@@ -20,7 +20,7 @@ export const PortraitBalance: React.FC = () => {
         </div>
       </div>
       <div className="flex gap-2 items-center z-0">
-        <div className="text-[9px] text-[#FFB400] whitespace-nowrap">Roulette Simulator</div>
+        <div className="text-[9px] text-[#FFB400] whitespace-nowrap">Roulette Royale</div>
         <div className="text-[9px] text-[#9A8546] whitespace-nowrap">0.25-10,000 chips</div>
       </div>
     </div>

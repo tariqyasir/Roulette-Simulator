@@ -82,7 +82,7 @@ const Header: React.FC<any> = ({ lastMessage, sendMessage }) => {
             onMouseEnter={() => setIsbetLimitModalOpen(true)}
             onMouseLeave={() => setIsbetLimitModalOpen(false)}
           >
-            <h2 className="text-xl text-[#FFB400]">Roulette Simulator</h2>
+            <h2 className="text-xl text-[#FFB400]">Roulette Royale</h2>
             <p className="text-sm hidden min-[600px]:block text-[#FFDB68] ">
               0.25-1,000,000 chips
             </p>

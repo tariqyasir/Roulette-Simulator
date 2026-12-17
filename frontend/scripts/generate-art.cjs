@@ -73,7 +73,7 @@ function feltBackground(w, h, { center = "#0f4a2c", edge = "#040d08", wheelSize 
   return svg(w, h, body, defs);
 }
 
-function wordmark(w, h, { title = "ROULETTE", sub = "SIMULATOR", withWheel = false } = {}) {
+function wordmark(w, h, { title = "ROULETTE", sub = "ROYALE", withWheel = false } = {}) {
   let body = "";
   let textY = h * 0.55;
   let size = Math.min(h * 0.5, w / (title.length * 0.72));
@@ -94,7 +94,7 @@ function monogram(w, h) {
   const r = Math.min(w, h) * 0.46;
   const body =
     `<circle cx="${w / 2}" cy="${h / 2}" r="${r}" fill="#0f4a2c" stroke="url(#gold)" stroke-width="${r * 0.1}"/>` +
-    `<text x="${w / 2}" y="${h / 2}" fill="url(#gold)" font-family="${FONT}" font-weight="700" font-size="${r * 0.95}" text-anchor="middle" dominant-baseline="central">RS</text>`;
+    `<text x="${w / 2}" y="${h / 2}" fill="url(#gold)" font-family="${FONT}" font-weight="700" font-size="${r * 0.95}" text-anchor="middle" dominant-baseline="central">RR</text>`;
   return svg(w, h, body, goldGradient);
 }
 
@@ -214,7 +214,7 @@ async function write(file, buf) {
   await write(img("logo.png"), wordmark(279, 158));
   await write(img("logo-clip.png"), wordmark(592, 184));
   await write(img("logopng1.png"), wordmark(777, 257));
-  await write(img("loby/HeaderTitle.png"), wordmark(892, 99, { title: "ROULETTE SIMULATOR", sub: "" }));
+  await write(img("loby/HeaderTitle.png"), wordmark(892, 99, { title: "ROULETTE ROYALE", sub: "" }));
   await write(img("Group 16387.png"), monogram(244, 244));
   await write(img("loby/Logo.png"), monogram(61, 61));
   await write(pub("logo.png"), monogram(114, 118));

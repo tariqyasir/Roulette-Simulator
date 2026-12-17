@@ -101,7 +101,7 @@ const LoginPage: React.FC = () => {
         <div className="bg-black rounded-2xl px-8 md:px-12 py-4">
           <div className="max-w-[312px]">
             <div className="flex justify-center">
-              <img src={GocLogo} alt={"Roulette Simulator"} className="w-[100px]" />
+              <img src={GocLogo} alt={"Roulette Royale"} className="w-[100px]" />
             </div>
             <div className="flex flex-col gap-7">
               <h1 className="text-white text-3xl font-semibold">Sign in</h1>
