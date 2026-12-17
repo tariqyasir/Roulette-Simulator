@@ -1,0 +1,8 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!env.sample
+npm-debug.log*
+.DS_Store

@@ -1,0 +1,428 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  overflow: hidden;
+  width: 100%;
+}
+body {
+  position: fixed;
+  overflow-y: scroll;
+  -webkit-overflow-scrolling: touch;
+}
+
+body {
+  margin: 0;
+  font-family: "Montserrat";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  width: 100vw;
+  height: 100vh;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  transition: background-color 5000s ease-in-out 0s;
+  -webkit-text-fill-color: #fff !important;
+}
+
+.game-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  background-image: url("assets/img/Desktop-BG.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.modal-container {
+  background-image: url("assets/img/modal_background.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+body {
+  overflow: hidden;
+}
+
+.portrait-board::before {
+  content: "";
+  z-index: -1;
+  @apply absolute top-0 right-0 bottom-0 left-0 rounded-xl;
+  background-image: url("assets/img/landscape_board_image.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  filter: opacity(0.5);
+}
+
+.portrait-background1 {
+  background-image: url("assets/img/RouletteRoyale_Landscape.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.portrait-loading {
+  background-image: url("assets/img/RouletteRoyale_portrait.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.landscape-board::before {
+  content: "";
+  z-index: -1;
+  @apply absolute top-0 right-0 bottom-0 left-0 rounded-xl;
+  background-image: url("assets/img/landscape_board_image.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  filter: opacity(0.5);
+}
+
+.landscape-loading {
+  background-image: url("assets/img/RouletteRoyale_Landscape.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.landscape-background {
+  background-image: url("assets/img/RouletteRoyale_Landscape.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.portrait-background {
+  background-image: url("assets/img/Goldy_background_Desktop_1500.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.roulette-page {
+  background-image: url("assets/img/RouletteRoyale_Background.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-color: black;
+  background-size: contain;
+}
+
+.rotate-parent {
+  perspective: 1920px;
+}
+
+.rotated-div {
+  transform-origin: bottom center;
+  transform: rotateX(40deg);
+  transition: 1.2s;
+}
+
+.origin-div {
+  transform-origin: bottom center;
+  transform: rotateX(0deg);
+  transition: 1.2s;
+}
+
+.portrait-origin-scale-div {
+  transform: scale(0.95);
+  transition: 0.8s;
+}
+
+.portrait-origin-reduced-div {
+  transform: scale(0.7);
+  transition: 0.8s;
+}
+
+.portrait-scaled-div {
+  transform: scale(0.6);
+  transition: 0.5s;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+
+.red-cell::before {
+  @apply bg-white absolute w-full h-full;
+  content: "";
+  clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+.red-cell::after {
+  @apply bg-red-700 absolute w-full h-full;
+  content: "";
+  clip-path: polygon(50% 5%, 95% 50%, 50% 95%, 5% 50%);
+}
+.black-cell::before {
+  @apply bg-white absolute w-full h-full;
+  content: "";
+  clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+
+.black-cell::after {
+  @apply bg-green-700 absolute w-full h-full;
+  content: "";
+  clip-path: polygon(50% 5%, 95% 50%, 50% 95%, 5% 50%);
+}
+
+.pentagon-button .pentagon::before {
+  position: relative;
+  content: "";
+  @apply bg-white absolute w-full h-full top-0 left-0 z-10;
+  clip-path: polygon(50% 0%, 0% 50%, 50% 100%, 100% 100%, 100% 0%);
+}
+
+.pentagon-button .pentagon::after {
+  position: relative;
+  content: "";
+  @apply bg-gray-700/70 absolute w-full h-full top-0 left-0 z-10;
+  clip-path: polygon(50% 1%, 1% 50%, 50% 99%, 99% 99%, 99% 1%);
+}
+
+.pentagon-button .pentagon-mask::before {
+  position: relative;
+  content: "";
+  @apply bg-white absolute w-full h-full top-0 left-0 z-20;
+  clip-path: polygon(50% 0%, 0% 50%, 50% 100%, 100% 100%, 100% 0%);
+}
+
+.pentagon-button .pentagon-mask::after {
+  position: relative;
+  content: "";
+  @apply bg-gray-800/90 absolute w-full h-full top-0 left-0 z-20;
+  clip-path: polygon(50% 1%, 1% 50%, 50% 99%, 99% 99%, 99% 1%);
+}
+
+.settings-container .nav-button {
+  @apply w-full inline-flex items-center justify-center p-4 rounded-t-lg transition-colors duration-200;
+}
+
+.settings-container .nav-button.active {
+  @apply text-[#FFD962] border-[#FFD962] border-b-4;
+}
+.settings-container .nav-button.deactive {
+  @apply text-white hover:text-[#FFD962] border-[1px];
+}
+
+button {
+  @apply transition-all duration-300;
+}
+
+.horizontal-slider .track-0 {
+  @apply bg-[#927329]/70 h-2 rounded-full;
+}
+
+.horizontal-slider .track-1 {
+  @apply bg-[#564315]/70 h-2 rounded-full;
+}
+
+.menu-modal-slider .track-0 {
+  @apply bg-[#989796]/70 h-2 rounded-full;
+}
+
+.menu-modal-slider .track-1 {
+  @apply bg-[#585753]/70 h-2 rounded-full;
+}
+
+.loby-container {
+  transform-origin: top left;
+  width: 100vw;
+  height: 100vh;
+  background-image: url("assets/img/loby/blackbg.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.portrait-coin-select-1 {
+  transform: translate3d(5px, -85px, 0px);
+}
+
+.portrait-coin-select-2 {
+  transform: translate3d(-35px, -65px, 0px);
+}
+
+.portrait-coin-select-3 {
+  transform: translate3d(-60px, -25px, 0px);
+}
+
+.portrait-coin-select-4 {
+  transform: translate3d(-60px, 25px, 0px);
+}
+
+.portrait-coin-select-5 {
+  transform: translate3d(-35px, 65px, 0px);
+}
+
+.portrait-coin-select-6 {
+  transform: translate3d(5px, 85px, 0px);
+}
+
+.landscape-coin-select-1 {
+  transform: translate3d(-85px, 5px, 0px);
+}
+
+.landscape-coin-select-2 {
+  transform: translate3d(-65px, -35px, 0px);
+}
+
+.landscape-coin-select-3 {
+  transform: translate3d(-25px, -60px, 0px);
+}
+
+.landscape-coin-select-4 {
+  transform: translate3d(25px, -60px, 0px);
+}
+
+.landscape-coin-select-5 {
+  transform: translate3d(65px, -35px, 0px);
+}
+
+.landscape-coin-select-6 {
+  transform: translate3d(85px, 5px, 0px);
+}
+
+.landscape-main-panel::before {
+  content: "";
+  z-index: -1;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-image: url("assets/img/Goldy_background_Desktop_1500.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  filter: opacity(0.3);
+}
+
+.landscape-origin-scale-div {
+  transform-origin: bottom center;
+  transform: scale(0.95);
+  transition: 1.2s;
+}
+
+.landscape-scaled-div {
+  transform-origin: bottom center;
+  transform: scale(0);
+  transition: 1.2s;
+}
+
+.gameRoomSwiper {
+  height: calc(100vh - 111px);
+}
+.landscapeGameRoomSwiper {
+  height: calc(100vh - 180px);
+}
+
+.gameRoomNameSwiper .swiper-slide {
+  display: flex !important;
+  margin-top: 4px;
+  margin-bottom: 4px;
+}
+
+.gameRoomNameSwiper .swiper-slide-thumb-active .room-name-panel {
+  @apply bg-gradient-to-r from-[#FFB800] to-[#9A6F00] text-white px-1;
+}
+
+.gameRoomNameSwiper {
+  height: 100%;
+}
+
+.swiper {
+  width: 100%;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+
+  /* Center slide text vertically */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.signin-container {
+  width: 100vw;
+  /* height: 100vh; */
+  font-feature-settings: normal;
+  font-family: "Poppins";
+  font-variant: normal;
+  line-height: 1.5;
+  tab-size: 4;
+  background-image: url("assets/img/Desktop-BG.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.video-background video {
+  position: fixed !important;
+  top: 0px !important;
+  left: 0px !important;
+  width: 100% !important;
+  height: auto !important;
+}
+
+.webrtc-player .unmute-blocker {
+  display: none;
+}
+
+.last-history-container ::-webkit-scrollbar {
+  width: 10px;
+  overflow: hidden;
+}
+
+.last-history-container ::-webkit-scrollbar-track {
+  background: #322400;
+  border-radius: 5px;
+}
+.last-history-container ::-webkit-scrollbar-thumb {
+  background: #d29f3b;
+  border-radius: 5px;
+}
+.last-history-container ::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+.blur-background {
+  background-color: #ffffff80;
+  backdrop-filter: blur(2px);
+}
+
+
+.tablet-horizontal-slider {
+  width: 350px;
+}
+
+.svg-shadow {
+  -webkit-filter: drop-shadow( 3px 3px 2px rgba(0, 0, 0, .7));
+  filter: drop-shadow( 3px 3px 2px rgba(0, 0, 0, .7));
+  /* Similar syntax to box-shadow */
+}
+
+.bonusgame-background {
+  background-image: url("assets/img/BG_BonusGame.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
